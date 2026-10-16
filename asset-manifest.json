@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/JeetoDeal/static/css/main.e6c13ad2.css",
+    "main.js": "/JeetoDeal/static/js/main.24c58609.js",
+    "static/js/453.3a41e480.chunk.js": "/JeetoDeal/static/js/453.3a41e480.chunk.js",
+    "static/media/6.jpeg": "/JeetoDeal/static/media/6.b4a101d39cb51cffc688.jpeg",
+    "static/media/8.jpeg": "/JeetoDeal/static/media/8.326dcab1b3cd349c6740.jpeg",
+    "static/media/5.jpeg": "/JeetoDeal/static/media/5.f9c2dbd0e12dc37211c2.jpeg",
+    "static/media/10.jpeg": "/JeetoDeal/static/media/10.0849ef4733f16b162c38.jpeg",
+    "static/media/2.jpeg": "/JeetoDeal/static/media/2.f178d2ff68b2116ae31d.jpeg",
+    "static/media/9.jpeg": "/JeetoDeal/static/media/9.28da083ab82f2322449a.jpeg",
+    "static/media/12.jpeg": "/JeetoDeal/static/media/12.4fdec65482853e9aea08.jpeg",
+    "static/media/1.jpeg": "/JeetoDeal/static/media/1.1e45148dd4ff3c95b2c9.jpeg",
+    "static/media/7.jpeg": "/JeetoDeal/static/media/7.b9a979b0d6d0dedbc8b8.jpeg",
+    "static/media/3.jpeg": "/JeetoDeal/static/media/3.43743c75192a6518d04d.jpeg",
+    "static/media/11.jpeg": "/JeetoDeal/static/media/11.120a6a33f38bbc7f2710.jpeg",
+    "static/media/4.jpeg": "/JeetoDeal/static/media/4.f46b3e666259bc451b6d.jpeg",
+    "static/media/13.jpeg": "/JeetoDeal/static/media/13.794798fc65e70ecef83f.jpeg",
+    "index.html": "/JeetoDeal/index.html",
+    "main.e6c13ad2.css.map": "/JeetoDeal/static/css/main.e6c13ad2.css.map",
+    "main.24c58609.js.map": "/JeetoDeal/static/js/main.24c58609.js.map",
+    "453.3a41e480.chunk.js.map": "/JeetoDeal/static/js/453.3a41e480.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.24c58609.js"
+  ]
+}
